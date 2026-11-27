@@ -1,0 +1,38 @@
+{
+  "hosts": [
+    {
+      "label": "nas",
+      "id": "host:aefc6822-6074-4e7b-b3e8-6f2e52515da3",
+      "status": "unreachable_from_here",
+      "detail": "timed out",
+      "attempts": [
+        {
+          "endpoint": "https://rex@nas.tailnet1.ts.net:7297",
+          "error": "timed out"
+        }
+      ]
+    },
+    {
+      "label": "laptop",
+      "id": "host:5eb01c06-eb6b-4fc2-a8c9-574338eeb356",
+      "status": "reachable",
+      "endpoint": "https://laptop-rex.tailnet0.ts.net",
+      "attempts": [
+        {
+          "endpoint": "https://laptop-rex.tailnet0.ts.net"
+        }
+      ]
+    },
+    {
+      "label": "rex",
+      "id": "host:01a19891-da96-75b1-8655-7807ef374977",
+      "status": "reachable",
+      "endpoint": "https://laptop-rex.tailnet0.ts.net",
+      "attempts": [
+        {
+          "endpoint": "https://laptop-rex.tailnet0.ts.net"
+        }
+      ]
+    }
+  ]
+}

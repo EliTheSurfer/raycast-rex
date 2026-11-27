@@ -1,0 +1,123 @@
+{
+  "actions": [
+    {
+      "name": "lazygit_popup",
+      "kind": "lua",
+      "title": "Lazygit",
+      "category": "Actions",
+      "source": "init.lua:28"
+    },
+    {
+      "name": "zsh_popup",
+      "kind": "lua",
+      "title": "Zsh Popup",
+      "category": "Actions",
+      "source": "init.lua:34"
+    },
+    {
+      "name": "jira_worktree_popup",
+      "kind": "lua",
+      "title": "Jira Issue to Worktree Session",
+      "category": "Actions",
+      "keywords": "gjw jira worktree",
+      "source": "init.lua:40"
+    },
+    {
+      "name": "pane_picker_popup",
+      "kind": "lua",
+      "title": "Search Panes",
+      "category": "Actions",
+      "keywords": "pane picker session",
+      "source": "init.lua:49"
+    },
+    {
+      "name": "goto_session",
+      "kind": "lua",
+      "title": "Go to Session by Position",
+      "category": "Actions",
+      "args": {
+        "additionalProperties": false,
+        "properties": {
+          "index": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "index"
+        ],
+        "type": "object"
+      },
+      "source": "init.lua:76"
+    },
+    {
+      "name": "com.superlogical.fs.download_begin",
+      "kind": "block",
+      "description": "Find files and directories to send to the client as a tar, and return the ticket for the rex.data.bytes.v1 stream that carries it. The block writes the tar and ends its output; the stream ends with ok once all of it is sent.",
+      "args": {
+        "type": "object",
+        "properties": {
+          "ref": {
+            "type": "string",
+            "description": "The ref for the download's data stream: download: followed by a UUID the client chooses, in canonical form."
+          },
+          "paths": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "The files and directories to send. Each is absolute, or starts with ~ for the home directory, or is relative to the block's working directory, and may be a pattern with *, ? and [...] as Go's filepath.Match reads them. A path or pattern that matches nothing fails the request. Each match becomes one top-level entry of the tar, named after the last part of its path."
+          },
+          "recursive": {
+            "type": "boolean",
+            "description": "Send directories, with everything in them. Without it a directory among the matches fails the request."
+          }
+        },
+        "required": [
+          "ref",
+          "paths"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "com.superlogical.fs.upload_begin",
+      "kind": "block",
+      "description": "Prepare to receive files and directories from the client as a tar, and return the ticket for the rex.data.bytes.v1 stream that carries it. The client writes the tar and ends its input; the stream ends with ok once every file is in place.",
+      "args": {
+        "type": "object",
+        "properties": {
+          "ref": {
+            "type": "string",
+            "description": "The ref for the upload's data stream: upload: followed by a UUID the client chooses, in canonical form."
+          },
+          "path": {
+            "type": "string",
+            "description": "Where the files go. If it is an existing directory, each top-level entry of the tar goes inside it. Otherwise the directory that would hold it must exist, the tar must have exactly one top-level entry, and that entry takes this name, replacing a file already there. A trailing separator says it must be a directory. Absolute, or starting with ~ for the home directory, or relative to the block's working directory. Empty means the working directory."
+          },
+          "roots": {
+            "type": "integer",
+            "description": "How many top-level entries the tar will hold. At least 1."
+          },
+          "entries": {
+            "type": "integer",
+            "description": "How many files, directories and symbolic links the tar will hold in all, top-level entries included."
+          },
+          "size": {
+            "type": "integer",
+            "description": "How many bytes of file content the tar will hold. The upload is refused if the destination's filesystem has too little room for them."
+          }
+        },
+        "required": [
+          "ref",
+          "roots",
+          "entries",
+          "size"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

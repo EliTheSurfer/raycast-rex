@@ -1,0 +1,821 @@
+{
+  "sessions": [
+    {
+      "blocks": {
+        "block:01a21d61-57cd-762e-9285-a096bd79aa65": {
+          "process": {
+            "child": {
+              "argv0": "claude",
+              "cwd": "/Users/user/projects/raycast-rex",
+              "invoked_path": "/Users/user/.local/bin/claude",
+              "name": "2.1.332",
+              "path": "/Users/user/.local/share/claude/versions/2.1.332",
+              "pid": 91872,
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "claude",
+              "cwd": "/Users/user/projects/raycast-rex",
+              "invoked_path": "/Users/user/.local/bin/claude",
+              "name": "2.1.332",
+              "path": "/Users/user/.local/share/claude/versions/2.1.332",
+              "pid": 91872,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": [
+              {
+                "app": "claude-code",
+                "effective_app": "claude-code",
+                "msg": "Running tests",
+                "owner": {
+                  "name": "2.1.332",
+                  "pid": 91872
+                },
+                "state": "working",
+                "updated_at": "2026-11-27T16:13:07.679654+01:00"
+              },
+              {
+                "app": "claude-code",
+                "effective_app": "claude-code",
+                "id": "b1zrox2bl",
+                "owner": {
+                  "name": "2.1.332",
+                  "pid": 91872
+                },
+                "state": "working",
+                "title": "Start the extension in Raycast development mode",
+                "updated_at": "2026-11-27T16:10:53.457195+01:00"
+              }
+            ]
+          },
+          "pwd": {},
+          "title": {
+            "owner": {
+              "name": "2.1.332",
+              "pid": 91872
+            },
+            "title": "Rex Raycast extension PRD milestones"
+          }
+        },
+        "block:01a21d61-6ef7-7f2a-8432-3daf78a21553": {
+          "process": {
+            "ancestors": [
+              {
+                "name": "login",
+                "path": "/usr/bin/login",
+                "pid": 93174,
+                "user": "root",
+                "user_id": 0
+              }
+            ],
+            "child": {
+              "name": "login",
+              "path": "/usr/bin/login",
+              "pid": 93174,
+              "user": "root",
+              "user_id": 0
+            },
+            "foreground": {
+              "argv0": "-zsh",
+              "cwd": "/Users/user/projects/raycast-rex",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 93175,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {
+            "owner": {
+              "name": "zsh",
+              "pid": 93175
+            },
+            "pwd": "file://mac-host/Users/user/projects/raycast-rex"
+          },
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 93175
+            },
+            "title": "user@mac-host:~/projects/raycast-rex"
+          }
+        }
+      },
+      "label": "raycast-rex",
+      "session_id": "session:01a21d61-57cd-7537-b66d-b73f231e8b1a",
+      "view": {
+        "active_window_id": "window:01a21d61-57df-7910-b610-a7e9b99f6306",
+        "label": "raycast-rex",
+        "revision": 8,
+        "session_id": "session:01a21d61-57cd-7537-b66d-b73f231e8b1a",
+        "windows": [
+          {
+            "focused_block_id": "block:01a21d61-57cd-762e-9285-a096bd79aa65",
+            "label": "claude",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d61-57cd-762e-9285-a096bd79aa65",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell",
+                    "owner": "client:01a21d8c-a4c7-7f17-9b30-4278748eb1bd"
+                  },
+                  {
+                    "block_id": "block:01a21d61-6ef7-7f2a-8432-3daf78a21553",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell",
+                    "owner": "client:01a21d8c-a4c7-7f17-9b30-4278748eb1bd"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d61-57df-7923-9a8b-3b27abae9e7d",
+                "layout": {
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "split": {
+                    "after": {
+                      "block_id": "block:01a21d61-6ef7-7f2a-8432-3daf78a21553",
+                      "rect": [
+                        0.5,
+                        0,
+                        0.5,
+                        1
+                      ]
+                    },
+                    "before": {
+                      "block_id": "block:01a21d61-57cd-762e-9285-a096bd79aa65",
+                      "rect": [
+                        0,
+                        0,
+                        0.5,
+                        1
+                      ]
+                    },
+                    "direction": "horizontal",
+                    "ratio": 0.5,
+                    "split_id": "split:01a21d61-6f11-7e50-bccf-80d059ad7835"
+                  }
+                }
+              }
+            ],
+            "window_id": "window:01a21d61-57df-7910-b610-a7e9b99f6306"
+          }
+        ]
+      }
+    },
+    {
+      "blocks": {
+        "block:01a21d63-58ff-780a-805e-17b22cf2897d": {
+          "process": {
+            "child": {
+              "argv0": "/bin/zsh",
+              "cwd": "/Users/user",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 11971,
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "/bin/zsh",
+              "cwd": "/Users/user",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 11971,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {
+            "owner": {
+              "name": "zsh",
+              "pid": 11971
+            },
+            "pwd": "file://mac-host/Users/user"
+          },
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 11971
+            },
+            "title": "user@mac-host:~"
+          }
+        },
+        "block:01a21d63-6292-7d94-8a02-422b668b100a": {
+          "process": {
+            "child": {
+              "argv0": "/bin/zsh",
+              "cwd": "/private/tmp",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 12359,
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "/bin/zsh",
+              "cwd": "/private/tmp",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 12359,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {
+            "owner": {
+              "name": "zsh",
+              "pid": 12359
+            },
+            "pwd": "file://mac-host/tmp"
+          },
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 12359
+            },
+            "title": "user@mac-host:/tmp"
+          }
+        },
+        "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2": {
+          "process": {
+            "child": {
+              "argv0": "/bin/zsh",
+              "cwd": "/Users/user/projects/demo/raw",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 12409,
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "/bin/zsh",
+              "cwd": "/Users/user/projects/demo/raw",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 12409,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {
+            "owner": {
+              "name": "zsh",
+              "pid": 12409
+            },
+            "pwd": "file://mac-host/Users/user/projects/demo/raw"
+          },
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 12409
+            },
+            "title": "user@mac-host:/Users/user/projects/demo/raw"
+          }
+        },
+        "block:01a21d63-c4ee-79a8-aa2c-31e760cf040f": {
+          "process": {
+            "child": {
+              "argv0": "/opt/homebrew/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/bin/codex",
+              "cwd": "/Users/user/projects/demo/agentdir",
+              "invoked_path": "/opt/homebrew/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/bin/codex",
+              "name": "codex",
+              "path": "/opt/homebrew/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/bin/codex",
+              "pid": 15395,
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "/opt/homebrew/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/bin/codex",
+              "cwd": "/Users/user/projects/demo/agentdir",
+              "invoked_path": "/opt/homebrew/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/bin/codex",
+              "name": "codex",
+              "path": "/opt/homebrew/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/bin/codex",
+              "pid": 15395,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": [
+              {
+                "app": "codex",
+                "effective_app": "codex",
+                "owner": {
+                  "name": "codex",
+                  "pid": 15395
+                },
+                "state": "idle",
+                "updated_at": "2026-11-27T15:24:18.547441+01:00"
+              }
+            ]
+          },
+          "pwd": {},
+          "title": {
+            "owner": {
+              "name": "codex",
+              "pid": 15395
+            },
+            "title": "agentdir"
+          }
+        },
+        "block:01a21d63-c521-79cf-960b-330daf12c170": {
+          "process": {
+            "child": {
+              "argv0": "/Users/user/.local/bin/cursor-agent",
+              "cwd": "/Users/user/projects/demo/agentdir",
+              "invoked_path": "/Users/user/.local/share/cursor-agent/versions/2026.02.27-e7d2ef6/node",
+              "name": "node",
+              "path": "/Users/user/.local/share/cursor-agent/versions/2026.02.27-e7d2ef6/node",
+              "pid": 15403,
+              "script": "/Users/user/.local/share/cursor-agent/versions/2026.02.27-e7d2ef6/index.js",
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "/Users/user/.local/bin/cursor-agent",
+              "cwd": "/Users/user/projects/demo/agentdir",
+              "invoked_path": "/Users/user/.local/share/cursor-agent/versions/2026.02.27-e7d2ef6/node",
+              "name": "node",
+              "path": "/Users/user/.local/share/cursor-agent/versions/2026.02.27-e7d2ef6/node",
+              "pid": 15403,
+              "script": "/Users/user/.local/share/cursor-agent/versions/2026.02.27-e7d2ef6/index.js",
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {},
+          "title": {
+            "title": ""
+          }
+        },
+        "block:01a21d63-c54b-7700-b345-d6b61881ea47": {
+          "process": {
+            "child": {
+              "argv0": "copilot",
+              "cwd": "/Users/user/projects/demo/agentdir",
+              "invoked_path": "/opt/homebrew/bin/copilot",
+              "name": "copilot",
+              "path": "/opt/homebrew/Caskroom/copilot-cli/0.0.420/copilot",
+              "pid": 15413,
+              "user": "user",
+              "user_id": 502
+            },
+            "foreground": {
+              "argv0": "copilot",
+              "cwd": "/Users/user/projects/demo/agentdir",
+              "invoked_path": "/opt/homebrew/bin/copilot",
+              "name": "copilot",
+              "path": "/opt/homebrew/Caskroom/copilot-cli/0.0.420/copilot",
+              "pid": 15413,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {},
+          "title": {
+            "owner": {
+              "name": "copilot",
+              "pid": 15413
+            },
+            "title": "GitHub Copilot"
+          }
+        },
+        "block:01a21d65-7dec-7d07-8954-e94eb055d88a": {
+          "process": {
+            "ancestors": [
+              {
+                "name": "login",
+                "path": "/usr/bin/login",
+                "pid": 28264,
+                "user": "root",
+                "user_id": 0
+              }
+            ],
+            "child": {
+              "name": "login",
+              "path": "/usr/bin/login",
+              "pid": 28264,
+              "user": "root",
+              "user_id": 0
+            },
+            "foreground": {
+              "argv0": "-zsh",
+              "cwd": "/private/tmp",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 28296,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {
+            "owner": {
+              "name": "zsh",
+              "pid": 28296
+            },
+            "pwd": "file://mac-host/tmp"
+          },
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 28296
+            },
+            "title": "user@mac-host:/tmp"
+          }
+        },
+        "block:01a21d66-7c29-7478-8f85-3a892096f17f": {
+          "process": {
+            "ancestors": [
+              {
+                "name": "login",
+                "path": "/usr/bin/login",
+                "pid": 35953,
+                "user": "root",
+                "user_id": 0
+              }
+            ],
+            "child": {
+              "name": "login",
+              "path": "/usr/bin/login",
+              "pid": 35953,
+              "user": "root",
+              "user_id": 0
+            },
+            "foreground": {
+              "argv0": "-zsh",
+              "cwd": "/private/tmp",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 35955,
+              "user": "user",
+              "user_id": 502
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {
+            "owner": {
+              "name": "zsh",
+              "pid": 35955
+            },
+            "pwd": "file://mac-host/tmp"
+          },
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 35955
+            },
+            "title": "user@mac-host:/tmp"
+          }
+        }
+      },
+      "label": "agents-demo",
+      "session_id": "session:01a21d63-58ff-75d0-8322-df8fe201694f",
+      "view": {
+        "active_window_id": "window:01a21d66-7ec7-7c31-a130-929beab189b3",
+        "label": "agents-demo",
+        "revision": 28,
+        "session_id": "session:01a21d63-58ff-75d0-8322-df8fe201694f",
+        "windows": [
+          {
+            "focused_block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+            "label": "Window 56fda0cf",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d63-58ff-780a-805e-17b22cf2897d",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell"
+                  },
+                  {
+                    "block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "splitter"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d63-5911-7c63-a015-137fb37b45c7",
+                "layout": {
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "split": {
+                    "after": {
+                      "block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+                      "rect": [
+                        0.6699999999999999,
+                        0,
+                        0.33000000000000007,
+                        1
+                      ]
+                    },
+                    "before": {
+                      "block_id": "block:01a21d63-58ff-780a-805e-17b22cf2897d",
+                      "rect": [
+                        0,
+                        0,
+                        0.6699999999999999,
+                        1
+                      ]
+                    },
+                    "direction": "horizontal",
+                    "ratio": 0.6699999999999999,
+                    "split_id": "split:01a21d63-62e5-7795-b547-2f0ef67d8260"
+                  }
+                }
+              }
+            ],
+            "window_id": "window:01a21d63-5911-7c5c-8e2a-37c756fda0cf"
+          },
+          {
+            "focused_block_id": "block:01a21d63-6292-7d94-8a02-422b668b100a",
+            "label": "tab-renamed",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d63-6292-7d94-8a02-422b668b100a",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell"
+                  },
+                  {
+                    "block_id": "block:01a21d65-7dec-7d07-8954-e94eb055d88a",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d63-62a1-72a7-a757-ebe5171009b3",
+                "layout": {
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "split": {
+                    "after": {
+                      "block_id": "block:01a21d65-7dec-7d07-8954-e94eb055d88a",
+                      "rect": [
+                        0.5,
+                        0,
+                        0.5,
+                        1
+                      ]
+                    },
+                    "before": {
+                      "block_id": "block:01a21d63-6292-7d94-8a02-422b668b100a",
+                      "rect": [
+                        0,
+                        0,
+                        0.5,
+                        1
+                      ]
+                    },
+                    "direction": "horizontal",
+                    "ratio": 0.5,
+                    "split_id": "split:01a21d65-7e09-7416-a0c7-2f03b89a937d"
+                  }
+                }
+              }
+            ],
+            "window_id": "window:01a21d63-62a1-72a3-b57b-f96c4f495ebc"
+          },
+          {
+            "focused_block_id": "block:01a21d63-c4ee-79a8-aa2c-31e760cf040f",
+            "label": "codex",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d63-c4ee-79a8-aa2c-31e760cf040f",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "codex-1"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d63-c502-71cc-b128-88a1cb4c3ffb",
+                "layout": {
+                  "block_id": "block:01a21d63-c4ee-79a8-aa2c-31e760cf040f",
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ]
+                }
+              }
+            ],
+            "window_id": "window:01a21d63-c502-71c5-bc4a-2a5004eb75c8"
+          },
+          {
+            "focused_block_id": "block:01a21d63-c521-79cf-960b-330daf12c170",
+            "label": "cursor-agent",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d63-c521-79cf-960b-330daf12c170",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d63-c530-7119-a625-0da6a3b3e354",
+                "layout": {
+                  "block_id": "block:01a21d63-c521-79cf-960b-330daf12c170",
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ]
+                }
+              }
+            ],
+            "window_id": "window:01a21d63-c530-7115-bb40-9cf838006bd4"
+          },
+          {
+            "focused_block_id": "block:01a21d63-c54b-7700-b345-d6b61881ea47",
+            "label": "copilot",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d63-c54b-7700-b345-d6b61881ea47",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d63-c559-7a29-b819-8122bdafd075",
+                "layout": {
+                  "block_id": "block:01a21d63-c54b-7700-b345-d6b61881ea47",
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ]
+                }
+              }
+            ],
+            "window_id": "window:01a21d63-c559-7a25-83ef-e45895c10d4a"
+          },
+          {
+            "focused_block_id": "block:01a21d66-7c29-7478-8f85-3a892096f17f",
+            "label": "Window eab189b3",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a21d66-7c29-7478-8f85-3a892096f17f",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64",
+                    "label": "shell"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a21d66-7ec7-7c35-b436-11882053aa18",
+                "layout": {
+                  "block_id": "block:01a21d66-7c29-7478-8f85-3a892096f17f",
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ]
+                }
+              }
+            ],
+            "window_id": "window:01a21d66-7ec7-7c31-a130-929beab189b3"
+          }
+        ]
+      }
+    }
+  ],
+  "version": {
+    "api_revision": 24,
+    "built_at": "2026-11-25T21:59:11Z",
+    "commit": "b070aae645f5cbfac65d65d031a8b712b2ebca36",
+    "dirty": false,
+    "platform": "darwin_arm64",
+    "rex_version": "0.1.0-preview.25"
+  }
+}

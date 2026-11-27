@@ -1,0 +1,71 @@
+{
+  "scope": "user",
+  "harnesses": [
+    {
+      "id": "claude",
+      "detected": true,
+      "session_naming": true,
+      "items": [
+        {
+          "kind": "skill",
+          "path": "/Users/user/.claude/skills/rex",
+          "state": "current"
+        },
+        {
+          "kind": "hook",
+          "path": "/Users/user/.claude/settings.json",
+          "state": "current"
+        }
+      ]
+    },
+    {
+      "id": "codex",
+      "detected": true,
+      "session_naming": true,
+      "items": [
+        {
+          "kind": "skill",
+          "path": "/Users/user/.agents/skills/rex",
+          "state": "current"
+        },
+        {
+          "kind": "hook",
+          "path": "/Users/user/.codex/hooks.json",
+          "state": "current"
+        }
+      ]
+    },
+    {
+      "id": "opencode",
+      "detected": false,
+      "session_naming": true,
+      "items": [
+        {
+          "kind": "skill",
+          "path": "/Users/user/.agents/skills/rex",
+          "state": "current"
+        },
+        {
+          "kind": "hook",
+          "state": "unsupported"
+        }
+      ]
+    },
+    {
+      "id": "pi",
+      "detected": false,
+      "session_naming": true,
+      "items": [
+        {
+          "kind": "skill",
+          "path": "/Users/user/.agents/skills/rex",
+          "state": "current"
+        },
+        {
+          "kind": "hook",
+          "state": "unsupported"
+        }
+      ]
+    }
+  ]
+}

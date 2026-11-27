@@ -1,0 +1,12 @@
+{
+  "session_id": "session:01a21d63-58ff-75d0-8322-df8fe201694f",
+  "initial_windows": [
+    {
+      "window_id": "window:01a21d63-5911-7c5c-8e2a-37c756fda0cf",
+      "block_ids": [
+        "block:01a21d63-58ff-780a-805e-17b22cf2897d"
+      ],
+      "revision": 1
+    }
+  ]
+}

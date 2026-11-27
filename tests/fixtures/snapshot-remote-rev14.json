@@ -1,0 +1,194 @@
+{
+  "version": {
+    "api_revision": 14,
+    "built_at": "2026-11-13T19:49:36Z",
+    "commit": "ad5a836cb95bf1685a2b2976762949c44f1d0828",
+    "dirty": false,
+    "platform": "darwin_arm64",
+    "rex_version": "0.1.0-preview.19"
+  },
+  "sessions": [
+    {
+      "blocks": {
+        "block:01a1dab8-c257-749f-afd6-71ef6ff76bc9": {
+          "process": {
+            "ancestors": [
+              {
+                "argv0": "-zsh",
+                "cwd": "/Users/user/projects/web",
+                "invoked_path": "/bin/zsh",
+                "name": "zsh",
+                "path": "/bin/zsh",
+                "pid": 1528,
+                "user": "user",
+                "user_id": 501
+              },
+              {
+                "name": "login",
+                "path": "/usr/bin/login",
+                "pid": 1328,
+                "user": "root",
+                "user_id": 0
+              }
+            ],
+            "child": {
+              "name": "login",
+              "path": "/usr/bin/login",
+              "pid": 1328,
+              "user": "root",
+              "user_id": 0
+            },
+            "foreground": {
+              "argv0": "claude",
+              "cwd": "/Users/user/projects/web",
+              "name": "2.1.326",
+              "path": "/Users/user/.local/share/claude/versions/2.1.326",
+              "pid": 17446,
+              "user": "user",
+              "user_id": 501
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": [
+              {
+                "app": "claude-code",
+                "effective_app": "claude-code",
+                "owner": {
+                  "name": "2.1.326",
+                  "pid": 17446
+                },
+                "state": "idle",
+                "updated_at": "2026-11-17T11:44:45.353043+01:00"
+              }
+            ]
+          },
+          "pwd": {},
+          "title": {
+            "owner": {
+              "name": "2.1.326",
+              "pid": 17446
+            },
+            "title": "Claude Code"
+          }
+        },
+        "block:01a1e8f1-fbf7-7013-88c2-052c1222a9ab": {
+          "process": {
+            "ancestors": [
+              {
+                "name": "login",
+                "path": "/usr/bin/login",
+                "pid": 31091,
+                "user": "root",
+                "user_id": 0
+              }
+            ],
+            "child": {
+              "name": "login",
+              "path": "/usr/bin/login",
+              "pid": 31091,
+              "user": "root",
+              "user_id": 0
+            },
+            "foreground": {
+              "argv0": "-zsh",
+              "cwd": "/Users/user/projects/web",
+              "invoked_path": "/bin/zsh",
+              "name": "zsh",
+              "path": "/bin/zsh",
+              "pid": 31092,
+              "user": "user",
+              "user_id": 501
+            },
+            "home": "/Users/user"
+          },
+          "program_status": {
+            "records": {}
+          },
+          "pwd": {},
+          "title": {
+            "owner": {
+              "name": "zsh",
+              "pid": 31092
+            },
+            "title": "user@laptop4:~/projects/web"
+          }
+        }
+      },
+      "label": "remote-project",
+      "session_id": "session:01a1b308-4cff-78b2-a733-6c1d37b81efa",
+      "view": {
+        "active_window_id": "window:01a1b308-4d22-720b-8c1b-50f3a7f0cb89",
+        "label": "remote-project",
+        "revision": 2000000029,
+        "session_id": "session:01a1b308-4cff-78b2-a733-6c1d37b81efa",
+        "windows": [
+          {
+            "focused_block_id": "block:01a1dab8-c257-749f-afd6-71ef6ff76bc9",
+            "label": "Window a7f0cb89",
+            "layers": [
+              {
+                "blocks": [
+                  {
+                    "block_id": "block:01a1dab8-c257-749f-afd6-71ef6ff76bc9",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "aeb25a56-2c3a-4b12-9aab-8eb755871857",
+                    "label": "shell"
+                  },
+                  {
+                    "block_id": "block:01a1e8f1-fbf7-7013-88c2-052c1222a9ab",
+                    "creator_name": "com.superlogical.terminal",
+                    "flavor": "com.superlogical.terminal.shell",
+                    "host_id": "aeb25a56-2c3a-4b12-9aab-8eb755871857",
+                    "label": "shell"
+                  }
+                ],
+                "bounds": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "kind": "tiled",
+                "layer_id": "layer:01a1b308-4d22-7213-8f93-8ff7d2cd8775",
+                "layout": {
+                  "rect": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "split": {
+                    "after": {
+                      "block_id": "block:01a1e8f1-fbf7-7013-88c2-052c1222a9ab",
+                      "rect": [
+                        0.5,
+                        0,
+                        0.5,
+                        1
+                      ]
+                    },
+                    "before": {
+                      "block_id": "block:01a1dab8-c257-749f-afd6-71ef6ff76bc9",
+                      "rect": [
+                        0,
+                        0,
+                        0.5,
+                        1
+                      ]
+                    },
+                    "direction": "horizontal",
+                    "ratio": 0.5,
+                    "split_id": "split:01a1e8f1-fc29-7b8d-b1d7-8aa748e5adac"
+                  }
+                }
+              }
+            ],
+            "window_id": "window:01a1b308-4d22-720b-8c1b-50f3a7f0cb89"
+          }
+        ]
+      }
+    }
+  ]
+}

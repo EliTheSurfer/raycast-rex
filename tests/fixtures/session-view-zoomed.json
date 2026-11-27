@@ -1,0 +1,109 @@
+{
+  "revision": 7,
+  "session_id": "session:01a21d63-58ff-75d0-8322-df8fe201694f",
+  "label": "agents-demo",
+  "active_window_id": "window:01a21d63-5911-7c5c-8e2a-37c756fda0cf",
+  "windows": [
+    {
+      "window_id": "window:01a21d63-5911-7c5c-8e2a-37c756fda0cf",
+      "label": "Window 56fda0cf",
+      "focused_block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+      "zoomed_block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+      "tiled_zoomed_block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+      "layers": [
+        {
+          "layer_id": "layer:01a21d63-5911-7c63-a015-137fb37b45c7",
+          "kind": "tiled",
+          "bounds": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "layout": {
+            "rect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "split": {
+              "split_id": "split:01a21d63-62e5-7795-b547-2f0ef67d8260",
+              "direction": "horizontal",
+              "ratio": 0.6699999999999999,
+              "before": {
+                "rect": [
+                  0,
+                  0,
+                  0.6699999999999999,
+                  1
+                ],
+                "block_id": "block:01a21d63-58ff-780a-805e-17b22cf2897d"
+              },
+              "after": {
+                "rect": [
+                  0.6699999999999999,
+                  0,
+                  0.33000000000000007,
+                  1
+                ],
+                "block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2"
+              }
+            }
+          },
+          "blocks": [
+            {
+              "block_id": "block:01a21d63-58ff-780a-805e-17b22cf2897d",
+              "label": "shell",
+              "creator_name": "com.superlogical.terminal",
+              "flavor": "com.superlogical.terminal.shell",
+              "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64"
+            },
+            {
+              "block_id": "block:01a21d63-62d7-7f2a-9fc6-c84a13f2bed2",
+              "label": "splitter",
+              "creator_name": "com.superlogical.terminal",
+              "flavor": "com.superlogical.terminal.shell",
+              "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "window_id": "window:01a21d63-62a1-72a3-b57b-f96c4f495ebc",
+      "label": "tab2",
+      "focused_block_id": "block:01a21d63-6292-7d94-8a02-422b668b100a",
+      "layers": [
+        {
+          "layer_id": "layer:01a21d63-62a1-72a7-a757-ebe5171009b3",
+          "kind": "tiled",
+          "bounds": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "layout": {
+            "rect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "block_id": "block:01a21d63-6292-7d94-8a02-422b668b100a"
+          },
+          "blocks": [
+            {
+              "block_id": "block:01a21d63-6292-7d94-8a02-422b668b100a",
+              "label": "shell",
+              "creator_name": "com.superlogical.terminal",
+              "flavor": "com.superlogical.terminal.shell",
+              "host_id": "d4fe4769-a038-420b-b20b-5663e08ded64"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

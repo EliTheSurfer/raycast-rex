@@ -1,0 +1,82 @@
+{
+  "clients": [
+    {
+      "client_id": "client:01a21d4d-8b5b-73d4-b552-f734b1056d6e",
+      "info": {
+        "kind": "app",
+        "platform": "macos",
+        "name": "Rex",
+        "version": "0.1.0-snapshot.2171",
+        "label": "mac-host"
+      },
+      "principal": {
+        "kind": "peer",
+        "transport": "unix",
+        "display": "uid 502",
+        "uid": 502,
+        "gid": 20,
+        "pid": 46638
+      },
+      "connected_at": "2026-11-27T14:59:10.939251+01:00",
+      "connection_state": "connected",
+      "session_ids": [
+        "session:01a18eb9-f04d-7791-8c54-37d16039169f",
+        "session:01a18f03-7b8e-7737-9636-a03d381ce55c",
+        "session:01a21d5e-25c9-7265-9d7c-c42697cf7141"
+      ]
+    },
+    {
+      "client_id": "client:01a21d4d-94fa-7daf-a28b-6fc9d9148e92",
+      "principal": {
+        "kind": "peer",
+        "transport": "unix",
+        "display": "uid 502",
+        "uid": 502,
+        "gid": 20,
+        "pid": 46638
+      },
+      "connected_at": "2026-11-27T14:59:13.402897+01:00",
+      "connection_state": "connected"
+    },
+    {
+      "client_id": "client:01a21d5d-e160-7b6d-bcaf-110ac14ba0b9",
+      "info": {
+        "kind": "other",
+        "name": "moshi-hook"
+      },
+      "principal": {
+        "kind": "peer",
+        "transport": "unix",
+        "display": "uid 502",
+        "uid": 502,
+        "gid": 20,
+        "pid": 2704
+      },
+      "connected_at": "2026-11-27T15:17:01.536749+01:00",
+      "connection_state": "connected",
+      "session_ids": [
+        "session:01a18eb9-f04d-7791-8c54-37d16039169f",
+        "session:01a21d5e-25c9-7265-9d7c-c42697cf7141"
+      ]
+    },
+    {
+      "client_id": "client:01a21d60-461a-7251-b410-c9da9fcfeb2d",
+      "info": {
+        "kind": "cli",
+        "platform": "macos",
+        "name": "rex",
+        "version": "0.1.0-preview.25"
+      },
+      "principal": {
+        "kind": "peer",
+        "transport": "unix",
+        "display": "uid 502",
+        "uid": 502,
+        "gid": 20,
+        "pid": 83873
+      },
+      "connected_at": "2026-11-27T15:19:38.394152+01:00",
+      "connection_state": "connected"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "home": {
+    "label": "",
+    "endpoint": "unix:///Users/user/Library/Application%20Support/rex/server.sock",
+    "this_machine": true,
+    "reached": true
+  },
+  "hosts": [
+    {
+      "host": {
+        "endpoints": [
+          "https://rex@nas.tailnet1.ts.net:7297"
+        ],
+        "icon": "server.rack",
+        "id": "host:aefc6822-6074-4e7b-b3e8-6f2e52515da3",
+        "label": "nas",
+        "updated_at": "2026-11-01T21:24:49.473283Z"
+      },
+      "from": "home",
+      "held": false
+    },
+    {
+      "host": {
+        "endpoints": [
+          "https://laptop-rex.tailnet0.ts.net"
+        ],
+        "icon": "macbook",
+        "id": "host:5eb01c06-eb6b-4fc2-a8c9-574338eeb356",
+        "label": "laptop",
+        "updated_at": "2026-11-01T21:24:34.496028Z"
+      },
+      "from": "home",
+      "held": false
+    },
+    {
+      "host": {
+        "id": "host:01a19891-da96-75b1-8655-7807ef374977",
+        "label": "rex",
+        "endpoints": [
+          "https://laptop-rex.tailnet0.ts.net"
+        ],
+        "added_from": "mac-host",
+        "updated_at": "2026-11-01T19:24:17.943163Z"
+      },
+      "from": "home",
+      "held": false
+    }
+  ],
+  "warnings": []
+}
