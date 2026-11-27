@@ -66,4 +66,4 @@ This extension stands on the shoulders of the wonderful [Herdr Raycast extension
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Parts adapted from the Herdr extension keep their original MIT notice in [NOTICE](NOTICE).
