@@ -1,0 +1,27 @@
+import type { Keyboard } from "@raycast/api";
+
+export const shortcuts = {
+  refresh: { modifiers: ["cmd", "shift"], key: "r" },
+  openInRex: { modifiers: ["cmd", "shift"], key: "t" },
+  prompt: { modifiers: ["cmd", "shift"], key: "p" },
+  output: { modifiers: ["cmd"], key: "o" },
+  rename: { modifiers: ["cmd"], key: "r" },
+  create: { modifiers: ["cmd"], key: "n" },
+  createSession: { modifiers: ["cmd", "shift"], key: "n" },
+  createWorktree: { modifiers: ["cmd", "shift"], key: "w" },
+  startAgent: { modifiers: ["cmd", "shift"], key: "a" },
+  copyId: { modifiers: ["cmd"], key: "c" },
+  copyPath: { modifiers: ["cmd", "shift"], key: "c" },
+  delete: { modifiers: ["ctrl"], key: "x" },
+  select: { modifiers: ["cmd"], key: "s" },
+  manageHosts: { modifiers: ["cmd", "shift"], key: "s" },
+  interrupt: { modifiers: ["ctrl"], key: "c" },
+  escape: { modifiers: ["cmd"], key: "." },
+  runCommand: { modifiers: ["cmd"], key: "e" },
+  split: { modifiers: ["cmd"], key: "d" },
+  zoom: { modifiers: ["cmd", "shift"], key: "enter" },
+  moveUp: { modifiers: ["cmd", "opt"], key: "arrowUp" },
+  moveDown: { modifiers: ["cmd", "opt"], key: "arrowDown" },
+  toggleDetail: { modifiers: ["cmd"], key: "i" },
+  pastePrompt: { modifiers: ["cmd", "shift"], key: "v" },
+} satisfies Record<string, Keyboard.Shortcut>;
